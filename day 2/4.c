@@ -34,7 +34,7 @@ int main(){
     //print the uniq elements:
     printf("After removing duplicates: ");
     for(int i=0; i<uniq_size; i++){
-        printf("%d ",uniq[i]);
+        printf("%d \t\n",uniq[i]);
     }
     
     return 0;
